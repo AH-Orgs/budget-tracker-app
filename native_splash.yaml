@@ -1,0 +1,13 @@
+flutter_native_splash:
+  android: true
+  ios: true
+  web: false
+
+
+  color: "#A5F2EF"
+  image: "assets/images/budget_tracking.png"
+
+
+flutter:
+  uses-material-design: true
+
