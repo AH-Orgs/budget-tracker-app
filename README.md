@@ -27,10 +27,10 @@ A simple and modern Flutter application for tracking income and expenses with vi
 
 ## 📥 Download
 ### 🔗 All Releases:
-https://github.com/HaarisAmir/Budget-Tracker-App/releases
+(https://github.com/AhmedSaud-M/budget-tracker-app/releases)
 
 ### 📦 Latest Version:
-https://github.com/HaarisAmir/Budget-Tracker-App/releases/tag/v1.0
+https://github.com/AhmedSaud-M/budget-tracker-app/releases/tag/V1.0.0
 
 ---
 
