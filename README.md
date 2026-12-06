@@ -41,7 +41,7 @@ https://github.com/AhmedSaud-M/budget-tracker-app/releases/tag/V1.0.0
 ---
 
 ## 📌 Version/Changes
-### v1.0:
+### v1.0.0:
 - Track income & expenses in a clean dashboard  
 - Category-based expense management  
 - Pie chart visualization of spending  
